@@ -1,7 +1,11 @@
 {
     "lockVersion":  1,
     "pluginId":  "pixso@pixso-codex",
-    "pluginVersion":  "1.0.15",
+    "pluginVersion":  "1.0.17",
+    "requires":  {
+                     "pixso":  ">=3.0.10",
+                     "mcpSchema":  2
+                 },
     "generatedBy":  "codex adapter alignment",
     "generatedAt":  "2026-06-18T07:30:19Z",
     "skills":  [

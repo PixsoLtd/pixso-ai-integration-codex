@@ -6,6 +6,6 @@ dependencies:
   tools:
     - type: "mcp"
       value: "pixso-local"
-      description: "Pixso desktop local MCP server with get_all_components and get_node_dsl"
+      description: "Pixso desktop local MCP server with read_components and get_node_dsl"
       transport: "streamable_http"
       url: "http://127.0.0.1:3667/mcp"
