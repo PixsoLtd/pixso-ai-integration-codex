@@ -1,7 +1,7 @@
 {
     "lockVersion":  1,
     "pluginId":  "pixso@pixso-codex",
-    "pluginVersion":  "1.0.17",
+    "pluginVersion":  "1.0.18",
     "requires":  {
                      "pixso":  ">=3.0.10",
                      "mcpSchema":  3
